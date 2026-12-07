@@ -919,7 +919,7 @@ body.experience-page{
 .experience-summary tbody tr:nth-child(even){
     background-color: #d6e1ef;
 }
-/*Responsive table for smaller screens*/
+/*Responsive table for tablet screens*/
 @media screen and (max-width: 768px){
     .experience-summary{
         padding: 1em;
@@ -934,9 +934,20 @@ body.experience-page{
         padding: 0.4em 0.2em;
         overflow-wrap: anywhere;
         white-space: normal;
+        letter-spacing: normal;
+        hyphens: auto;
     }
     .experience-summary caption{
         font-size: 1.3em;
+    }
+}
+/*Responsive table for smaller screens*/
+@media screen and (max-width: 480px){
+    .experience-summary{
+        padding: 0.5em;
+    }
+    .experience-summary table{
+        font-size: 0.65em;
     }
 }
 /*Experience Card Styling*/
