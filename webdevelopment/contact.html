@@ -3,9 +3,9 @@
   
   <!--
   Name: Katherine Link
-  Date: Novemeber 3rd, 2026
+  Date: December 6th, 2026
   Course: IS_LT 4355
-  Description: 6: Activity 6: Adding Layound to your about.html
+  Description: 7: Project: Final Website
   -->
   <!--Contains metadata and browser instructions, not visible on page-->
   
@@ -22,18 +22,22 @@
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="nav.css">
     <link rel="shortcut icon" type="image/x-icon" href="favicon.ico">
+    <!--Custom Fonts (DM Serif Display, Outfit, & Lexend) from Google Fonts Used Here-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Lexend:wght@100..900&family=Outfit:wght@100..900&display=swap" rel="stylesheet">
   </head>
   
-  <body>
+  <body class="contact-page">
     <!--Visual section for banners, logos, or navigation-->
     <header>
       <!--Header Logo-->
       <div class="header-logo">
-        <img src="logo.png" alt="Site Logo">
+        <img src="logo.png" alt="Site Logo-Katherine Link-Speech, Language, and Hearing Sciences">
       </div>
       <!--Navigation Bar-->
       <div class="header-navigation">
-        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox" aria-label="Toggle navigation menu">
         <label for="menu-toggle" class="menu-icon">&#9776;</label>
         <nav>
           <ul>
@@ -56,83 +60,99 @@
 
     
     <!--Content will go here-->
-    <div class="contact-title">
-      <h1>CONTACT ME</h1>
-    </div>
+      <main>
+      <div class="contact-title">
+        <h1>CONTACT ME</h1>
+      </div>
 
-    <section class="contact-section">
+      <section class="contact-section">
 
-      <div class="contact-info">
-        <h2>Let's Connect!</h2>
-        <p>I am open to making new connections, learning about opportunities, and discussing all things speech-language pathology! </p>
-          <ul>
-            <li>314-402-4001</li>
-            <li>kglyw6@umsystem.edu</li>
-          </ul>
+        <div class="contact-info">
+          <h2>Let's Connect!</h2>
+          <p>I am open to making new connections, learning about opportunities, and discussing all things speech-language pathology! </p>
+            <ul>
+              <li>314-402-4001</li>
+              <li>kglyw6@umsystem.edu</li>
+            </ul>
         
-        <h3>Feel Free to Reach Out About</h3>
-          <ul>
-            <li>My undergraduate experiences</li>
-            <li>Feedback or suggestions about the website</li>
-            <Li>Speech, language, and hearing opportunities</Li>
-            <li>Any questions you may have!</li>
-          </ul>
+          <h3>Feel Free to Reach Out About</h3>
+            <ul>
+              <li>My undergraduate experiences</li>
+              <li>Feedback or suggestions about the website</li>
+              <li>Speech, language, and hearing opportunities</li>
+              <li>Any questions you may have!</li>
+            </ul>
 
-      </div>
+        </div>
 
-      <div class="contact-form">
-        <h2>Send Me A Message</h2>
+        <div class="contact-form">
+          <h2>Send Me A Message</h2>
 
-        <!--Contact Form-->
-        <form action="mailto:kglyw6@umsystem.edu?Subject=Contact%20Form" method="post" enctype="text/plain">
+          <!--Contact Form-->
+          <form action="mailto:kglyw6@umsystem.edu?Subject=Contact%20Form" method="post" enctype="text/plain">
 
-          <!--Title Information-->
-          <label for="title">Title:</label>
-          <select id="title" name="title" required>
-            <option value="" disabled selected>Select your title</option>
-            <option value="ms">Ms.</option>
-            <option value="mrs">Mrs.</option>
-            <option value="mr">Mr.</option>
-            <option value="dr">Dr.</option>
-          </select>
+            <!--Title Information-->
+            <label for="title">Title:</label>
+            <select id="title" name="title" required>
+              <option value="" disabled selected>Select your title</option>
+              <option value="ms">Ms.</option>
+              <option value="mrs">Mrs.</option>
+              <option value="mr">Mr.</option>
+              <option value="dr">Dr.</option>
+            </select>
 
-          <!--Name Information-->
-          <label for="fullname">Full Name:</label>
-          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required>
-          
-          <!--Email Information-->
-          <label for="email">Email Address:</label>
-          <input type="email" id="email" name="email" placeholder="Enter your email address" required>
-          
-          <!--Reason For Contact-->
-          <label for="reason">Reason for Contact:</label>
-          <select id="reason" name="reason" required>
-            <option value="" disabled selected>Select a reason</option>
-            <option value="question">Question</option>
-            <option value="feedback">Feedback</option>
-            <option value="opportunity">Opportunity</option>
-            <option value="other">Other</option>
-          </select>
+            <!--Name Information-->
+            <div class="name-row">
+              <div>
+                <label for="firstname">First Name:</label>
+                <input type="text" id="firstname" name="firstname" placeholder="Enter your first name" required>
+              </div>
 
-          <!--Message-->
-          <label for="message">Message:</label>
-          <textarea id="message" name="message" placeholder="Enter your message" required></textarea>
+              <div>
+                <label for="lastname">Last Name:</label>
+                <input type="text" id="lastname" name="lastname" placeholder="Enter your last name" required>
+              </div>
+            </div>
+            
+            <!--Email Information-->
+            <label for="email">Email Address:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+            
+            <!--Reason For Contact-->
+            <label for="reason">Reason for Contact:</label>
+            <select id="reason" name="reason" required>
+              <option value="" disabled selected>Select a reason</option>
+              <option value="question">Question</option>
+              <option value="feedback">Feedback</option>
+              <option value="opportunity">Opportunity</option>
+              <option value="other">Other</option>
+            </select>
 
-          <!--Submit Button-->
-          <input type="submit" value="Submit">
+            <!--Follow Up Preference-->
+            <div class="contact-checkbox">
+              <input type="checkbox" id="followup" name="followup" value="yes">
+              <label for="followup">I would like a follow-up response.</label>
+            </div>
 
-        </form>
-      </div>
+            <!--Message-->
+            <label for="message">Message:</label>
+            <textarea id="message" name="message" placeholder="Enter your message" required></textarea>
 
-    </section>
-    
+            <!--Submit Button-->
+            <input type="submit" value="Submit">
+
+          </form>
+        </div>
+
+      </section>
+    </main>
+      
     <footer>
       <!--Contact Information-->
       <p><img src="media/email.png" alt="Email Icon"> kglyw6@umsystem.edu</p>
       <p><img src="media/phone.png" alt="Phone Icon"> 314-402-4001</p>
       <p class="footer-copyright">&copy; 2026 Katherine Link</p>
     </footer>
-
   </body>
   
 </html>
